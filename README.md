@@ -1,6 +1,6 @@
 # Seedance Video Prompt Library
 
-Explore **803 Seedance video examples** with their generated clips and full prompts. Browse by creative use case, study how prompts describe a scene, and adapt the ideas for your next video.
+Explore **802 Seedance video examples** with their generated clips and full prompts. Browse by creative use case, study how prompts describe a scene, and adapt the ideas for your next video.
 
 This library is for AI video creators, filmmakers, marketers, designers, social media teams, and anyone learning to write more specific video prompts. It helps you move from a broad idea to concrete references for camera work, action, pacing, style, and sound.
 
@@ -15,7 +15,7 @@ This library is for AI video creators, filmmakers, marketers, designers, social 
 | Use case | Example |
 |---|---|
 | **People & lifestyle** | [Seoul Summer Night Vlog](02_Beauty_Fashion.md#3-seoul-summer-night-vlog) · 16:9, 1080p, 30s |
-| **Music video** | [Two-Idol K-pop MV, Shot by Shot](11_Music_Performance.md#1-two-idol-k-pop-mv-shot-by-shot) · 16:9, 1080p, 30s |
+| **Music video** | [iPhone-shot Street Dance Music Video](11_Music_Performance.md#5-iphone-shot-street-dance-music-video) · 16:9, 480p, 15s |
 | **Stylized character action** | [Braided Swordswoman Breaks Out of the Letterbox Frame](10_Animation_Stylized.md#2-braided-swordswoman-breaks-out-of-the-letterbox-frame) · 16:9, 1080p, 30s |
 
 Each example links to its category entry, where you can watch the clip, open the full prompt, and check the source post and generation details.
@@ -34,10 +34,10 @@ Each example links to its category entry, where you can watch the clip, open the
 | Comedy & Plot Twists | 39 | [Browse](08_Comedy_Plot_Twists.md) |
 | Food & Cooking | 24 | [Browse](09_Food_Cooking.md) |
 | Animation & Stylized | 117 | [Browse](10_Animation_Stylized.md) |
-| Music & Performance | 10 | [Browse](11_Music_Performance.md) |
+| Music & Performance | 9 | [Browse](11_Music_Performance.md) |
 | Education & Knowledge | 1 | [Browse](12_Education_Knowledge.md) |
 | Other | 46 | [Browse](13_Other.md) |
-| **Total** | **803** | |
+| **Total** | **802** | |
 
 ## How to use the library
 

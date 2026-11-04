@@ -1,31 +1,10 @@
 # Music & Performance — Seedance Prompt Cases
 
-10 cases. Select a video link to view the generated clip. Full prompts are expandable below each case.
+9 cases. Select a video link to view the generated clip. Full prompts are expandable below each case.
 
 ---
 
-## 1. Two-Idol K-pop MV, Shot by Shot
-
-▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/8aeab163-c47c-4200-a5f0-123e12cd39e4/generate.mp4)**
-
-![Two-Idol K-pop MV, Shot by Shot](https://cdn.lipsync.video/lipsync/cdn/feature-case/8aeab163-c47c-4200-a5f0-123e12cd39e4/cover.jpg)
-
-**16:9 · 1080p · 30s · Seedance 2.5**
-
-[Original post](https://x.com/Just_sharon7/status/2083422886686031982) · 2026-08-01 13:21 (UTC+08:00)
-
-<details>
-<summary>Show full prompt</summary>
-
-```text
-30-second ultra-realistic K-pop MV featuring two young East Asian women with flawless synchronization, cinematic lighting, glossy skin, realistic hair and fabric physics, natural body motion, and 4K live-action quality. Vibrant hot pink, electric blue, and silver color palette. 0–2s: Wide shot in a bright circular pink studio with reflective floor. Pink-haired woman (left) and black-haired woman (right) perform energetic opening pose and synchronized dance. 2–4s: Medium close-up of the black-haired woman on a blue spotlight stage, confidently pointing at the camera. 4–6s: Pink-haired woman dances before shimmering blue-silver tinsel curtains, dramatic hair flip and fluid arm movements. 6–8s: Back to the pink studio. Both perform synchronized choreography with sharp arm waves, hip sways, and strong formations. 8–10s: Extreme close-up of both faces against a blue background, glossy makeup, subtle smiles, and direct eye contact. 10–14s: Solo shots at the tinsel backdrop. Pink-haired woman mouths lyrics and gestures confidently, followed by the black-haired woman with relaxed jacket styling. 14–18s: Pink studio. Coordinated jacket choreography, hair flips, powerful synchronized dance, ending hands-on-hips. 18–22s: Glamour close-ups. Black-haired woman under glittering bokeh lights, then pink-haired woman with wind-blown hair against a soft pink background. 22–24s: Blue spotlight stage. Mirrored black-haired performer effect with synchronized spins and flowing hair. 24–26s: Both walk confidently toward the camera in front of shimmering tinsel curtains, reflections visible on the floor. 26–29s: Final synchronized dance and ending pose in the pink circular studio, standing together and looking into the camera. Style: Hyper-realistic live action, Seedance 2.5-quality motion realism, perfect lip sync, natural weight shifts, flowing hair, realistic fabric simulation, polished K-pop music video cinematography.
-```
-
-</details>
-
----
-
-## 2. Solo K-POP MV · Second-by-Second Y2K Candy World Storyboard
+## 1. Solo K-POP MV · Second-by-Second Y2K Candy World Storyboard
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/a3bb5a41-f5d2-49d2-8367-95ef0ee6e1a7/generate.mp4)**
 
@@ -280,7 +259,7 @@ CD表面产生真实彩虹衍射，像素星空和镀铬行星随节奏闪动。
 
 ---
 
-## 4. Vibrant K-pop Stage Performance
+## 3. Vibrant K-pop Stage Performance
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/ce3be79f-0dc6-4668-8e75-63de9a2ec916/generate.mp4)**
 
@@ -325,7 +304,7 @@ Important motion requirements: The idols must dance first before putting their h
 
 ---
 
-## 5. An Injured Female Dancer Rests Alone in a Dance Studio Corner
+## 4. An Injured Female Dancer Rests Alone in a Dance Studio Corner
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/fe906f80-2366-4c30-b0f8-406469152de7/generate.mp4)**
 
@@ -346,7 +325,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 
 ---
 
-## 6. iPhone-shot Street Dance Music Video
+## 5. iPhone-shot Street Dance Music Video
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/5f973619-b220-4ce9-9e68-0b5fd52810a8/generate.mp4)**
 
@@ -429,7 +408,7 @@ The main dan
 
 ---
 
-## 8. Dynamic Image-to-Video Music Visualizer
+## 7. Dynamic Image-to-Video Music Visualizer
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/08a20da1-2756-453c-98b1-a4146e9f4f2a/generate.mp4)**
 
@@ -450,7 +429,7 @@ generate an interesting music video using this image as first frame,be professio
 
 ---
 
-## 9. Modern Dance Studio Music Video
+## 8. Modern Dance Studio Music Video
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/733bb20a-2557-440b-83cb-dfc105c3912b/generate.mp4)**
 
@@ -489,7 +468,7 @@ generate an interesting music video using this image as first frame,be professio
 
 ---
 
-## 11. Front-Row Girl Captures a Feverish Stadium Concert
+## 10. Front-Row Girl Captures a Feverish Stadium Concert
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/a06b5229-dfdd-4626-a4bf-f964a599b16c/generate.mp4)**
 
@@ -738,7 +717,7 @@ NO AI-SLOP.
 
 ---
 
-## 12. Dance Performance in a Korean Schoolyard
+## 11. Dance Performance in a Korean Schoolyard
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/69fa7c18-6917-4baf-a19d-287c442c4536/generate.mp4)**
 
@@ -765,7 +744,7 @@ ENVIRONMENT / DAYLIGHT CORE: Typical details baked in: multi-story school buildi
 
 ---
 
-## 13. A Young Woman’s Musical Journey Through Japan
+## 12. A Young Woman’s Musical Journey Through Japan
 
 ▶ **[Watch video](https://cdn.lipsync.video/lipsync/cdn/feature-case/d9de9150-1a94-4c78-9a73-79f5a1e4153b/generate.mp4)**
 
