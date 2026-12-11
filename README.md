@@ -39,6 +39,22 @@ Each example links to its category entry, where you can watch the clip, open the
 | Other | 46 | [Browse](13_Other.md) |
 | **Total** | **802** | |
 
+## JSON data
+
+Download or load the library as UTF-8 JSON from `data/`:
+
+| File | Contents |
+|---|---|
+| [prompts.json](data/prompts.json) | All 802 cases with full prompts, media links, source attribution, and generation settings. |
+| [categories.json](data/categories.json) | The 13 categories, their IDs, Markdown files, and case counts. |
+| [metadata.json](data/metadata.json) | Dataset description, schema version, file references, totals, and content rights. |
+
+`prompts.json` and `categories.json` contain arrays. Join each prompt's `category_id` to a category's `id`. Prompt `id` values come from the media case IDs; `source_file` and `source_index` (the case number in its Markdown heading) locate the original entry. Each record includes `title`, `prompt`, `video_url`, `cover_url`, `aspect_ratio`, `resolution`, numeric `duration_seconds`, a `models` array, and `source_url`. `published_at` uses ISO 8601 with its original UTC+08:00 offset, or `null` when the source has no publication date.
+
+Paths in `metadata.json.files` are relative to `data/`. Category `file` and prompt `source_file` paths are relative to the repository root.
+
+The category Markdown files are the source of truth. When contributing cases or corrections, update the JSON exports and counts to match. The same content rights described below apply to these exports.
+
 ## How to use the library
 
 1. Choose a category that matches your project or the style you want to explore.
@@ -65,7 +81,7 @@ This repository indexes examples from creators and links to their original posts
 
 ## Create with Lipsync
 
-[Lipsync](https://lipsync.video/?utm_source=github&utm_medium=readme&utm_campaign=seedance_prompt_library) brings AI video creation and lip sync tools together for creators making scenes, ads, performances, and social videos. Explore Lipsync when you are ready to turn an idea or reference into a video.
+[Lipsync](https://lipsync.video/ai-video?utm_source=github&utm_medium=readme&utm_campaign=seedance_prompt_library) brings AI video creation and lip sync tools together for creators making scenes, ads, performances, and social videos. Explore Lipsync when you are ready to turn an idea or reference into a video.
 
 ---
 

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "name": "Awesome Seedance Prompts | AI Video Prompt Library",
+  "description": "Explore 802 Seedance AI video prompt examples across 13 categories, with full prompts, generated videos, and settings for ads, film, animation, and more.",
+  "keywords": [
+    "Seedance prompts",
+    "Seedance video prompts",
+    "Seedance 2.5 prompts",
+    "Seedance 2.0 prompts",
+    "AI video prompt examples",
+    "AI video prompt library",
+    "cinematic video prompts",
+    "AI advertising prompts",
+    "AI animation prompts"
+  ],
+  "prompt_count": 802,
+  "category_count": 13,
+  "files": {
+    "prompts": "prompts.json",
+    "categories": "categories.json"
+  },
+  "source_of_truth": "Category Markdown files listed in categories.json",
+  "content_rights": "Prompts and media remain the property of their respective creators or rights holders. Inclusion does not grant reuse or redistribution rights. See README.md for details."
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "advertising-products",
+    "name": "Advertising & Products",
+    "file": "01_Advertising_Products.md",
+    "prompt_count": 88
+  },
+  {
+    "id": "beauty-fashion",
+    "name": "Beauty & Fashion",
+    "file": "02_Beauty_Fashion.md",
+    "prompt_count": 175
+  },
+  {
+    "id": "lifestyle-vlogs",
+    "name": "Lifestyle & Vlogs",
+    "file": "03_Lifestyle_Vlogs.md",
+    "prompt_count": 82
+  },
+  {
+    "id": "film-narrative",
+    "name": "Film & Narrative",
+    "file": "04_Film_Narrative.md",
+    "prompt_count": 32
+  },
+  {
+    "id": "action-adventure",
+    "name": "Action & Adventure",
+    "file": "05_Action_Adventure.md",
+    "prompt_count": 115
+  },
+  {
+    "id": "fantasy-sci-fi",
+    "name": "Fantasy & Sci-Fi",
+    "file": "06_Fantasy_Sci_Fi.md",
+    "prompt_count": 61
+  },
+  {
+    "id": "horror-suspense",
+    "name": "Horror & Suspense",
+    "file": "07_Horror_Suspense.md",
+    "prompt_count": 13
+  },
+  {
+    "id": "comedy-plot-twists",
+    "name": "Comedy & Plot Twists",
+    "file": "08_Comedy_Plot_Twists.md",
+    "prompt_count": 39
+  },
+  {
+    "id": "food-cooking",
+    "name": "Food & Cooking",
+    "file": "09_Food_Cooking.md",
+    "prompt_count": 24
+  },
+  {
+    "id": "animation-stylized",
+    "name": "Animation & Stylized",
+    "file": "10_Animation_Stylized.md",
+    "prompt_count": 117
+  },
+  {
+    "id": "music-performance",
+    "name": "Music & Performance",
+    "file": "11_Music_Performance.md",
+    "prompt_count": 9
+  },
+  {
+    "id": "education-knowledge",
+    "name": "Education & Knowledge",
+    "file": "12_Education_Knowledge.md",
+    "prompt_count": 1
+  },
+  {
+    "id": "other",
+    "name": "Other",
+    "file": "13_Other.md",
+    "prompt_count": 46
+  }
+]
